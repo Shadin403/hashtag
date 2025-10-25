@@ -1,0 +1,10 @@
+[01-Apr-2025 06:42:51 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.1.31. in /home/creativedesignbd/ecommerce7.creativedesign.com.bd/core/vendor/composer/platform_check.php on line 24
+[01-Apr-2025 14:36:26 UTC] PHP Warning:  require(/home/creativedesignbd/ecommerce8.creativedesign.com.bd/core/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/creativedesignbd/ecommerce8.creativedesign.com.bd/core/vendor/composer/autoload_real.php on line 55
+[01-Apr-2025 14:36:26 UTC] PHP Warning:  require(/home/creativedesignbd/ecommerce8.creativedesign.com.bd/core/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/creativedesignbd/ecommerce8.creativedesign.com.bd/core/vendor/composer/autoload_real.php on line 55
+[01-Apr-2025 14:36:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/creativedesignbd/ecommerce8.creativedesign.com.bd/core/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/creativedesignbd/ecommerce8.creativedesign.com.bd/core/vendor/composer/autoload_real.php:55
+Stack trace:
+#0 /home/creativedesignbd/ecommerce8.creativedesign.com.bd/core/vendor/composer/autoload_real.php(38): composerRequire79531092af3a7f54284bf9a2860eb14e('0e6d7bf4a5811bf...', '/home/creatived...')
+#1 /home/creativedesignbd/ecommerce8.creativedesign.com.bd/core/vendor/autoload.php(12): ComposerAutoloaderInit79531092af3a7f54284bf9a2860eb14e::getLoader()
+#2 /home/creativedesignbd/ecommerce8.creativedesign.com.bd/index.php(13): require('/home/creatived...')
+#3 {main}
+  thrown in /home/creativedesignbd/ecommerce8.creativedesign.com.bd/core/vendor/composer/autoload_real.php on line 55
